@@ -1,0 +1,22 @@
+{
+  "name": "chatko",
+  "displayName": "Chatko",
+  "version": "1.0.0",
+  "description": "Your Chatko AI agents in Claude Code: conversations, leads, statistics, testing an agent and adding knowledge. Signs in to Chatko with OAuth.",
+  "author": {
+    "name": "Siteko",
+    "url": "https://chatkoai.com"
+  },
+  "homepage": "https://chatkoai.com/integrations/claude",
+  "license": "MIT",
+  "keywords": [
+    "chatko",
+    "ai-agents",
+    "whatsapp",
+    "customer-support",
+    "leads",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://chatkoai.com/privacy"
+}

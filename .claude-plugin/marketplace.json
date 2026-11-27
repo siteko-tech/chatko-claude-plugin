@@ -1,0 +1,13 @@
+{
+  "name": "chatko",
+  "owner": { "name": "Siteko", "url": "https://chatkoai.com" },
+  "metadata": { "description": "Chatko for Claude Code: your Chatko AI agents, their conversations, leads and knowledge." },
+  "plugins": [
+    {
+      "name": "chatko",
+      "source": "./plugins/chatko",
+      "description": "Connect Claude Code to your Chatko agents: weekly reviews, knowledge gaps, agent tests and leads.",
+      "category": "productivity"
+    }
+  ]
+}

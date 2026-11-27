@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chatko": {
+      "type": "http",
+      "url": "https://chatkoai.com/api/mcp"
+    }
+  }
+}
