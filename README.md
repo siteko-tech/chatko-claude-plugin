@@ -24,7 +24,7 @@ Then run `/mcp` in Claude Code, choose **chatko** and sign in to Chatko. A Chatk
 ## Without the plugin
 
 - **Claude Code with an API key:** `claude mcp add --transport http --scope user chatko https://chatkoai.com/api/mcp --header "Authorization: Bearer ck_live_..."`. Create the key at https://chatkoai.com/dev/api.
-- **claude.ai, Claude Desktop and mobile:** add a custom connector with the URL `https://chatkoai.com/api/mcp`. To use the skill there, download [chatko-skill.zip](https://github.com/siteko-tech/chatko-claude-plugin/releases/latest/download/chatko-skill.zip) and upload it under Settings > Capabilities > Skills.
+- **claude.ai, Claude Desktop and mobile:** add a custom connector with the URL `https://chatkoai.com/api/mcp`. To use the skill there, download [chatko-skill.zip](https://github.com/siteko-tech/chatko-claude-plugin/releases/latest/download/chatko-skill.zip) and upload it in Claude: Customize > Skills > + > Create skill > Upload a skill ("Code execution and file creation" must be on in Settings > Capabilities).
 
 Guide: https://chatkoai.com/integrations/claude · Privacy: https://chatkoai.com/privacy
 
